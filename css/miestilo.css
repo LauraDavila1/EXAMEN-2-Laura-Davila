@@ -1,0 +1,190 @@
+body {
+    background-color: beige;
+}
+
+.goldman-regular{
+    font-family: "Goldman", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.goldman-bold{
+    font-family: "Goldman", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.gris{
+    color: gray;
+}
+
+.bold{
+    font-weight: bold;
+}
+
+.rojo{
+    color: #CE1211;
+}
+
+#logo{
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.shadows-into-light-regular{
+    font-family: "Shadows Into Light", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+#hero{
+    background-color: #EEEEEE;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+#about-us{
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.paddingtop{
+    padding-top: 20px;
+}
+
+.italic{
+    font-style: italic;
+}
+
+#ftinfo{
+    background-color: #201F24;
+    color: white;
+    padding-bottom: 20px;
+    padding-top: 20px;
+}
+
+.paddingiz{
+    padding-left: 10px;
+}
+
+.padding_iconos{
+    padding-left: 6px;
+    padding-right: 6px;
+    padding-top: 3px;
+    padding-bottom: 3px;
+}
+
+.contacto_h{
+  text-align: center;
+  margin: 30px 0;
+}
+
+.contacto_h p{
+  color: gray;
+  font-size: 14px;
+  margin: 0;
+}
+
+.contacto_h h2{
+  font-size: 28px;
+  font-weight: normal;
+}
+
+.contacto_h .highlight{
+  color: red;
+  font-weight: bold;
+}
+
+.margen_mapa{
+  margin-bottom: 30px;
+}
+
+.informacion_contacto{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin: 20px;
+}
+
+.contacto_caja{
+  display: flex;
+  align-items: center;
+  background: #f7f7f7;
+  padding: 15px;
+  border-radius: 5px;
+}
+
+.icono_contacto {
+  width: 50px;
+  height: 50px;
+  background: red;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-size: 22px;
+  margin-right: 15px;
+}
+
+.detalle_contacto1{
+  margin: 0;
+  font-size: 16px;
+}
+
+.detalle_contacto2{
+  margin: 5px 0 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.contacto_f1 {
+  background: #fff;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 5px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.row1 {
+  display: flex;
+  gap: 15px;
+}
+
+.row1 input,
+.row1 textarea {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.fondo1{
+  background: red;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 16px;
+  display: block;
+  margin: 0 auto;
+}
+
+.padding_imagen{
+    padding-left: 40px;
+}
+
+.padding_imagen2{
+    padding-right: 40px;
+}
